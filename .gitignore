@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.local
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.log
+
+# Локальные настройки IDE и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

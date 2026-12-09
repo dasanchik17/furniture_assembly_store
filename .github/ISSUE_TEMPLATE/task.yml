@@ -1,0 +1,36 @@
+name: Задача разработки
+description: Небольшая задача с целью и проверяемым результатом
+title: "[Задача]: "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Цель
+      description: Какую проблему решаем и для кого?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Что сделать
+      description: Перечислите конкретные действия и границы задачи.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Критерии приёмки
+      description: Как убедиться, что задача выполнена?
+      placeholder: "- [ ] Проверяемый результат"
+    validations:
+      required: true
+  - type: textarea
+    id: learning
+    attributes:
+      label: Что изучить
+      description: Темы, которые нужно понять при выполнении задачи.
+  - type: textarea
+    id: verification
+    attributes:
+      label: Как проверить
+      description: Команды, запросы и пользовательские сценарии.
