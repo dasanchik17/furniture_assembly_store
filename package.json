@@ -1,0 +1,16 @@
+{
+  "name": "furniture-assembly-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PERN: React frontend and a scaffold for an Express/PostgreSQL backend.",
+  "scripts": {
+    "dev": "npm --prefix client run dev --",
+    "build": "npm --prefix client run build",
+    "lint": "npm --prefix client run lint",
+    "typecheck": "npm --prefix client run typecheck",
+    "preview": "npm --prefix client run preview --",
+    "install:client": "npm --prefix client install",
+    "format": "npm --prefix client run format",
+    "format:check": "npm --prefix client run format:check"
+  }
+}

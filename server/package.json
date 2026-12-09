@@ -1,0 +1,7 @@
+{
+  "name": "furniture-assembly-server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Заготовка Node.js + Express + PostgreSQL. Реализацию пишет автор проекта."
+}
